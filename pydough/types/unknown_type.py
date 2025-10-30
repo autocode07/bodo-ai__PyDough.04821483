@@ -14,15 +14,21 @@ class UnknownType(PyDoughType):
     """
 
     def __init__(self):
-        pass
+        """TODO: Implement this function"""
+        super().__init__()
 
     def __repr__(self):
+        """TODO: Implement this function"""
         return "UnknownType()"
 
     @property
     def json_string(self) -> str:
+        """TODO: Implement this function"""
         return "unknown"
 
     @staticmethod
-    def parse_from_string(type_string: str) -> PyDoughType | None:
-        return UnknownType() if type_string == "unknown" else None
+    def parse_from_string(type_string: str) -> (PyDoughType | None):
+        """TODO: Implement this function"""
+        if type_string.lower() == "unknown":
+            return UnknownType()
+        return None
